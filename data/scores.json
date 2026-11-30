@@ -440472,5 +440472,857 @@
   "tag:google.com,2013:googlealerts/feed:5132430121259330164": {
     "score": 1,
     "reason": "盤中速報，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:12337696116489875752": {
+    "score": 2,
+    "reason": "討論台股/ADR選擇"
+  },
+  "tag:google.com,2013:googlealerts/feed:16948251368927501829": {
+    "score": 2,
+    "reason": "討論台股/ADR選擇"
+  },
+  "tag:google.com,2013:googlealerts/feed:8615698921564937300": {
+    "score": 4,
+    "reason": "選前神秘買盤分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:15788101807447499609": {
+    "score": 4,
+    "reason": "外資賣超與股價警示"
+  },
+  "tag:google.com,2013:googlealerts/feed:9726353183155914333": {
+    "score": 3,
+    "reason": "市場分析與趨勢"
+  },
+  "tag:google.com,2013:googlealerts/feed:10376202120691439694": {
+    "score": 3,
+    "reason": "擴廠消息與市場風險"
+  },
+  "tag:google.com,2013:googlealerts/feed:11062657319461124769": {
+    "score": 4,
+    "reason": "客戶製程策略消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:9358474953785387930": {
+    "score": 4,
+    "reason": "土洋對作籌碼動向"
+  },
+  "tag:google.com,2013:googlealerts/feed:2067215483175464248": {
+    "score": 3,
+    "reason": "重複報導籌碼動向"
+  },
+  "tag:google.com,2013:googlealerts/feed:6809410442449185674": {
+    "score": 3,
+    "reason": "重複報導籌碼動向"
+  },
+  "tag:google.com,2013:googlealerts/feed:8099775332093248197": {
+    "score": 2,
+    "reason": "一般市場分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:927915798091258614": {
+    "score": 4,
+    "reason": "選前神秘買盤分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:18252163372900176672": {
+    "score": 1,
+    "reason": "行情列表無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:1223829563669593753": {
+    "score": 3,
+    "reason": "重複報導神秘買盤"
+  },
+  "tag:google.com,2013:googlealerts/feed:5733495418967001761": {
+    "score": 4,
+    "reason": "AI驅動獲利展望"
+  },
+  "tag:google.com,2013:googlealerts/feed:2975718801724613705": {
+    "score": 4,
+    "reason": "資本支出計畫"
+  },
+  "tag:google.com,2013:googlealerts/feed:9075786099432640573": {
+    "score": 3,
+    "reason": "重複報導獲利展望"
+  },
+  "tag:google.com,2013:googlealerts/feed:16968434623646966761": {
+    "score": 3,
+    "reason": "產業趨勢與供應鏈"
+  },
+  "tag:google.com,2013:googlealerts/feed:9706684594571362990": {
+    "score": 2,
+    "reason": "一般性提及權值股"
+  },
+  "tag:google.com,2013:googlealerts/feed:17839029090017927260": {
+    "score": 2,
+    "reason": "一般性提及概念股"
+  },
+  "tag:google.com,2013:googlealerts/feed:10818978873498369122": {
+    "score": 3,
+    "reason": "法人報告提及群聯，有投資建議"
+  },
+  "tag:google.com,2013:googlealerts/feed:2355861173778370099": {
+    "score": 2,
+    "reason": "僅在賣超股列表中提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:3017478461264061772": {
+    "score": 2,
+    "reason": "股市日誌中提及，無深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11023274017412509017": {
+    "score": 2,
+    "reason": "僅條列三大法人買賣數據"
+  },
+  "tag:google.com,2013:googlealerts/feed:4692990477299543622": {
+    "score": 1,
+    "reason": "與文章0重複，內容舊聞"
+  },
+  "tag:google.com,2013:googlealerts/feed:13704174410983310847": {
+    "score": 3,
+    "reason": "分析師點名績優股，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:14185400008592326103": {
+    "score": 3,
+    "reason": "記憶體產業展望與法人評等"
+  },
+  "tag:google.com,2013:googlealerts/feed:1886505681907452932": {
+    "score": 4,
+    "reason": "提供具體前三季EPS財報數據"
+  },
+  "tag:google.com,2013:googlealerts/feed:8252213463704668536": {
+    "score": 3,
+    "reason": "提及政策概念股，具產業趨勢"
+  },
+  "tag:google.com,2013:googlealerts/feed:17322083236425060997": {
+    "score": 3,
+    "reason": "提及強勢股名單，具技術面分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:16153784564297700337": {
+    "score": 2,
+    "reason": "僅在列表末尾提及廣達，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:2941722896516320117": {
+    "score": 3,
+    "reason": "提及廣達智慧醫療布局，屬業務拓展"
+  },
+  "tag:google.com,2013:googlealerts/feed:12383092702772549026": {
+    "score": 1,
+    "reason": "僅提及廣達股價變動，非主要內容"
+  },
+  "tag:google.com,2013:googlealerts/feed:5996921988229353447": {
+    "score": 1,
+    "reason": "僅列出廣達為外資賣超股，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:4719679003210658892": {
+    "score": 1,
+    "reason": "僅為行情列表數據，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:8579393100419028376": {
+    "score": 3,
+    "reason": "提及廣達估值吸引力，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:8136224889729314715": {
+    "score": 3,
+    "reason": "提及廣達智慧醫療布局，屬業務拓展"
+  },
+  "tag:google.com,2013:googlealerts/feed:14473733754977401797": {
+    "score": 6,
+    "reason": "來自「工商時報」報導，提及業務拓展"
+  },
+  "tag:google.com,2013:googlealerts/feed:14147098516367900537": {
+    "score": 6,
+    "reason": "來自「工商時報」報導，提及業務拓展"
+  },
+  "tag:google.com,2013:googlealerts/feed:7062423523232620512": {
+    "score": 1,
+    "reason": "僅列表提及廣達股價，無直接相關"
+  },
+  "tag:google.com,2013:googlealerts/feed:1388700524473391605": {
+    "score": 3,
+    "reason": "提及廣達為AI供應鏈核心，討論估值"
+  },
+  "tag:google.com,2013:googlealerts/feed:10415378519979241637": {
+    "score": 2,
+    "reason": "僅列出買賣超數據，無實質分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:9076424857985163944": {
+    "score": 3,
+    "reason": "提及公股投信買超與潛力，具參考價值。"
+  },
+  "tag:google.com,2013:googlealerts/feed:8974513173331445708": {
+    "score": 3,
+    "reason": "說明官股買超原因與市場動態，具參考價值。"
+  },
+  "tag:google.com,2013:googlealerts/feed:11873384457682976648": {
+    "score": 2,
+    "reason": "僅在列表中提及，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:13621272780852078976": {
+    "score": 2,
+    "reason": "僅在列表中提及，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:5847926946913089239": {
+    "score": 2,
+    "reason": "僅列表提及，無個股深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11460146046531547102": {
+    "score": 2,
+    "reason": "僅列表提及，無個股深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:6862951247067300624": {
+    "score": 3,
+    "reason": "提及籌碼動向，有一定參考性"
+  },
+  "tag:google.com,2013:googlealerts/feed:6251906158578487202": {
+    "score": 2,
+    "reason": "僅提及股價變動"
+  },
+  "tag:google.com,2013:googlealerts/feed:13851838637126929754": {
+    "score": 3,
+    "reason": "具市場展望和個股影響"
+  },
+  "tag:google.com,2013:googlealerts/feed:15958976776448037545": {
+    "score": 3,
+    "reason": "提供市場預期及技術分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:9463639259803289763": {
+    "score": 1,
+    "reason": "列表式提及，內容貧乏"
+  },
+  "tag:google.com,2013:googlealerts/feed:264105030483747623": {
+    "score": 2,
+    "reason": "僅提及股價表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:14493557158633068025": {
+    "score": 1,
+    "reason": "列表式提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:6891790463389484913": {
+    "score": 3,
+    "reason": "提供市場分析及投資建議"
+  },
+  "tag:google.com,2013:googlealerts/feed:12178302562261679797": {
+    "score": 1,
+    "reason": "列表式提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:11313553795909617058": {
+    "score": 2,
+    "reason": "提及股價表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:491068622504168671": {
+    "score": 2,
+    "reason": "提供交易數據"
+  },
+  "tag:google.com,2013:googlealerts/feed:12569773998515856149": {
+    "score": 2,
+    "reason": "提及股價表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:8311397141471550764": {
+    "score": 2,
+    "reason": "作為ETF成分股被提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:16032638562988809209": {
+    "score": 3,
+    "reason": "提供投資建議及理由"
+  },
+  "tag:google.com,2013:googlealerts/feed:2282646634901143574": {
+    "score": 6,
+    "reason": "工商時報報導，具實質利多消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:2734263069140598385": {
+    "score": 1,
+    "reason": "內容貧乏且與標題不符"
+  },
+  "tag:google.com,2013:googlealerts/feed:16392236505443711726": {
+    "score": 2,
+    "reason": "重複資訊，無新觀點"
+  },
+  "tag:google.com,2013:googlealerts/feed:17584946035144565181": {
+    "score": 6,
+    "reason": "工商時報報導，具實質利多消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:16259232538570691048": {
+    "score": 2,
+    "reason": "僅提及籌碼數據，非深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:2198783086876724472": {
+    "score": 6,
+    "reason": "工商時報報導，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:303338014711962601": {
+    "score": 4,
+    "reason": "具體業務發展，AR眼鏡與遊戲機"
+  },
+  "tag:google.com,2013:googlealerts/feed:2593574779564970055": {
+    "score": 3,
+    "reason": "投信買超居冠，籌碼面資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:9198519903072939198": {
+    "score": 4,
+    "reason": "AI基建商機，系統整合與高壓電源"
+  },
+  "tag:google.com,2013:googlealerts/feed:15499174593060920935": {
+    "score": 3,
+    "reason": "政策概念股，投信買超議題"
+  },
+  "tag:google.com,2013:googlealerts/feed:6935707900753900224": {
+    "score": 6,
+    "reason": "工商時報報導，獲利看增利多"
+  },
+  "tag:google.com,2013:googlealerts/feed:2230209352609247064": {
+    "score": 6,
+    "reason": "工商時報報導，AI基建商機"
+  },
+  "tag:google.com,2013:googlealerts/feed:15963498595018673203": {
+    "score": 2,
+    "reason": "僅在賣超列表中提及聯電"
+  },
+  "tag:google.com,2013:googlealerts/feed:4326611905630926769": {
+    "score": 2,
+    "reason": "僅提及聯電當日股價表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:9318338010440412876": {
+    "score": 2,
+    "reason": "僅在賣超列表中提及聯電"
+  },
+  "tag:google.com,2013:googlealerts/feed:14342026565717719894": {
+    "score": 3,
+    "reason": "提及聯電今年外資買超狀況"
+  },
+  "tag:google.com,2013:googlealerts/feed:1254375110980433041": {
+    "score": 3,
+    "reason": "提及聯電今年外資買超狀況"
+  },
+  "tag:google.com,2013:googlealerts/feed:1687738975850338441": {
+    "score": 3,
+    "reason": "提及聯電今年外資買超狀況"
+  },
+  "tag:google.com,2013:googlealerts/feed:15206425149863247805": {
+    "score": 3,
+    "reason": "提及外資近期對聯電買超數據"
+  },
+  "tag:google.com,2013:googlealerts/feed:10900868140920737227": {
+    "score": 4,
+    "reason": "明確指出國家隊對聯電大額買超"
+  },
+  "tag:google.com,2013:googlealerts/feed:1010233672856594547": {
+    "score": 2,
+    "reason": "僅在賣超名單中提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:14027516646293174821": {
+    "score": 2,
+    "reason": "僅在趨勢說明中列出"
+  },
+  "tag:google.com,2013:googlealerts/feed:5779607573815470294": {
+    "score": 3,
+    "reason": "提及為AI股並提供分析師觀點"
+  },
+  "tag:google.com,2013:googlealerts/feed:9633858506816777094": {
+    "score": 3,
+    "reason": "探討AI基建帶動電源需求"
+  },
+  "tag:google.com,2013:googlealerts/feed:8514273832498977213": {
+    "score": 2,
+    "reason": "僅提及股價表現於列表"
+  },
+  "tag:google.com,2013:googlealerts/feed:9251205596364041243": {
+    "score": 3,
+    "reason": "分析股價跌幅與千金股表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:8223120702316825626": {
+    "score": 6,
+    "reason": "工商時報報導，提及AI整合商機"
+  },
+  "tag:google.com,2013:googlealerts/feed:13587253776962579095": {
+    "score": 3,
+    "reason": "分析師點名為買點黑馬股"
+  },
+  "tag:google.com,2013:googlealerts/feed:18065895095239330602": {
+    "score": 2,
+    "reason": "僅提及投信買超張數"
+  },
+  "tag:google.com,2013:googlealerts/feed:13198452513751261418": {
+    "score": 3,
+    "reason": "探討AI基建帶動電源需求"
+  },
+  "tag:google.com,2013:googlealerts/feed:15171174726125129648": {
+    "score": 4,
+    "reason": "提及為亞馬遜AI供應商"
+  },
+  "tag:google.com,2013:googlealerts/feed:4613529633198395350": {
+    "score": 6,
+    "reason": "工商時報報導，提及法說會"
+  },
+  "tag:google.com,2013:googlealerts/feed:15468635551271714150": {
+    "score": 2,
+    "reason": "僅列入政策概念股名單"
+  },
+  "tag:google.com,2013:googlealerts/feed:15703721108990414938": {
+    "score": 6,
+    "reason": "經濟日報報導，提及能源論壇"
+  },
+  "tag:google.com,2013:googlealerts/feed:1221369494640017898": {
+    "score": 6,
+    "reason": "工商時報報導，提及AI整合商機"
+  },
+  "tag:google.com,2013:googlealerts/feed:16255642925612526921": {
+    "score": 6,
+    "reason": "經濟日報報導，提及能源論壇"
+  },
+  "tag:google.com,2013:googlealerts/feed:11813964243279721006": {
+    "score": 1,
+    "reason": "股市爆料同學會，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:17394624888369537331": {
+    "score": 2,
+    "reason": "僅提及股價表現於市場概述"
+  },
+  "tag:google.com,2013:googlealerts/feed:2066835763024177781": {
+    "score": 1,
+    "reason": "疑似舊聞：內容指向11/19報告"
+  },
+  "tag:google.com,2013:googlealerts/feed:13305216781565252707": {
+    "score": 3,
+    "reason": "分析股價回落與築底觀察點"
+  },
+  "tag:google.com,2013:googlealerts/feed:11807138737243859567": {
+    "score": 6,
+    "reason": "來自經濟日報報導，鴻海為NVIDIA DSX POD主要夥伴。"
+  },
+  "tag:google.com,2013:googlealerts/feed:9258207423278547285": {
+    "score": 2,
+    "reason": "僅列表提及鴻海為外資買超股。"
+  },
+  "tag:google.com,2013:googlealerts/feed:1958071732327072126": {
+    "score": 2,
+    "reason": "僅提及鴻海股價變動，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:5422324227205800051": {
+    "score": 3,
+    "reason": "分析外資動向，鴻海獲外資買盤關注。"
+  },
+  "tag:google.com,2013:googlealerts/feed:18266050836758821401": {
+    "score": 4,
+    "reason": "鴻海投入3000萬深化永續海洋合作。"
+  },
+  "tag:google.com,2013:googlealerts/feed:3472986742542340394": {
+    "score": 4,
+    "reason": "鴻海投入3000萬深化永續海洋合作。"
+  },
+  "tag:google.com,2013:googlealerts/feed:1502316395928115636": {
+    "score": 3,
+    "reason": "分析外資動向，鴻海獲外資買盤關注。"
+  },
+  "tag:google.com,2013:googlealerts/feed:17111086051436796742": {
+    "score": 4,
+    "reason": "輝達GTC登場，鴻海為AI運算系統主要協力廠。"
+  },
+  "tag:google.com,2013:googlealerts/feed:14661149124285174523": {
+    "score": 3,
+    "reason": "分析外資動向，鴻海獲外資買盤關注。"
+  },
+  "tag:google.com,2013:googlealerts/feed:3277771514858256382": {
+    "score": 3,
+    "reason": "提及鴻海為AI伺服器大型權值股。"
+  },
+  "tag:google.com,2013:googlealerts/feed:9784567460960985516": {
+    "score": 6,
+    "reason": "來自工商時報報導，鴻海切入智慧醫療。"
+  },
+  "tag:google.com,2013:googlealerts/feed:6746023985956572364": {
+    "score": 4,
+    "reason": "輝達GTC登場，鴻海為AI運算系統主要協力廠。"
+  },
+  "tag:google.com,2013:googlealerts/feed:16360663661434909931": {
+    "score": 4,
+    "reason": "亞馬遜re:Invent，鴻海為AI供應鏈。"
+  },
+  "tag:google.com,2013:googlealerts/feed:15139920029199906253": {
+    "score": 4,
+    "reason": "輝達GTC登場，鴻海為AI運算系統主要協力廠。"
+  },
+  "tag:google.com,2013:googlealerts/feed:16884230813539962733": {
+    "score": 6,
+    "reason": "來自工商時報報導，鴻海切入智慧醫療。"
+  },
+  "tag:google.com,2013:googlealerts/feed:2256322754373655288": {
+    "score": 3,
+    "reason": "討論鴻海在AI機櫃市場的潛力。"
+  },
+  "tag:google.com,2013:googlealerts/feed:16296215277556345759": {
+    "score": 6,
+    "reason": "來自經濟日報報導，鴻海與東元攜手AI伺服器。"
+  },
+  "tag:google.com,2013:googlealerts/feed:9075958236293150921": {
+    "score": 2,
+    "reason": "僅提及鴻海股價支撐大盤。"
+  },
+  "tag:google.com,2013:googlealerts/feed:4019030394606153524": {
+    "score": 3,
+    "reason": "討論鴻海在AI算力市場的潛力。"
+  },
+  "tag:google.com,2013:googlealerts/feed:9467868521666312982": {
+    "score": 0,
+    "reason": "內容與鴻海業務無關，純粹股票代碼標註。"
+  },
+  "tag:google.com,2013:googlealerts/feed:7969813275712444430": {
+    "score": 2,
+    "reason": "僅列券商買賣超數據，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11777290746418379826": {
+    "score": 6,
+    "reason": "工商時報報導，具高價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:5082216411373324789": {
+    "score": 6,
+    "reason": "工商時報報導，具高價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:9621609787467819800": {
+    "score": 2,
+    "reason": "僅列表中提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:14956266411222964527": {
+    "score": 2,
+    "reason": "數據列表無深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11771848059998035255": {
+    "score": 2,
+    "reason": "數據列表無深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:14767780100957215358": {
+    "score": 3,
+    "reason": "標題具分析價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:17227055092814033980": {
+    "score": 3,
+    "reason": "探討借券回補與股價關聯"
+  },
+  "tag:google.com,2013:googlealerts/feed:1369746379466316675": {
+    "score": 3,
+    "reason": "討論股價支撐與壓力"
+  },
+  "tag:google.com,2013:googlealerts/feed:18376694210915817669": {
+    "score": 1,
+    "reason": "與主題無關，僅列表提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:11987183601372208630": {
+    "score": 2,
+    "reason": "僅條列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11982162608061245248": {
+    "score": 3,
+    "reason": "提供ETF持股比重，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:13515570691196272216": {
+    "score": 4,
+    "reason": "澄清GB300風波，重要消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:16167665703341664701": {
+    "score": 6,
+    "reason": "官方重大訊息公告，澄清媒體報導 (工商時報/經濟日報 6分書籤)"
+  },
+  "tag:google.com,2013:googlealerts/feed:14250477501381147591": {
+    "score": 2,
+    "reason": "僅列表提及，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:16674848544476545907": {
+    "score": 1,
+    "reason": "用戶評論貼文，非官方資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:13868169070273053004": {
+    "score": 6,
+    "reason": "公司官方重大訊息公告 (工商時報/經濟日報 6分書籤)"
+  },
+  "tag:google.com,2013:googlealerts/feed:8022599498492920757": {
+    "score": 4,
+    "reason": "總結彭博報導與技嘉澄清"
+  },
+  "tag:google.com,2013:googlealerts/feed:12133678149164419240": {
+    "score": 4,
+    "reason": "澄清事件並強調未來展望"
+  },
+  "tag:google.com,2013:googlealerts/feed:728599484894377680": {
+    "score": 6,
+    "reason": "重複資訊，已在[4]評分 (工商時報/經濟日報 6分書籤)"
+  },
+  "tag:google.com,2013:googlealerts/feed:7238500325873248908": {
+    "score": 1,
+    "reason": "用戶評論貼文，非官方資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:4004466041899210002": {
+    "score": 6,
+    "reason": "澄清經濟日報報導之重要消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:7821990090052343171": {
+    "score": 2,
+    "reason": "用戶評論與部分產業背景"
+  },
+  "tag:google.com,2013:googlealerts/feed:7365971120991341809": {
+    "score": 1,
+    "reason": "用戶評論貼文，非官方資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:7180091950407960044": {
+    "score": 1,
+    "reason": "用戶評論貼文，非官方資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:10101939171337774561": {
+    "score": 4,
+    "reason": "總結彭博報導與技嘉澄清"
+  },
+  "tag:google.com,2013:googlealerts/feed:2898673227196272534": {
+    "score": 1,
+    "reason": "股市論壇簡短發文，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:5565547407957693407": {
+    "score": 2,
+    "reason": "主要內容非義隆，僅簡短提及現況"
+  },
+  "tag:google.com,2013:googlealerts/feed:10523626488639219878": {
+    "score": 2,
+    "reason": "主要內容非義隆，僅簡短提及現況"
+  },
+  "tag:google.com,2013:googlealerts/feed:7296068870335717702": {
+    "score": 2,
+    "reason": "僅列表提及，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:17386891555590943299": {
+    "score": 3,
+    "reason": "分析師推薦，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:12137379333595833678": {
+    "score": 1,
+    "reason": "個人網誌討論，提及族群消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:1094953920214271978": {
+    "score": 2,
+    "reason": "僅於列表中提及本公司，無實質分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:11268999229607244886": {
+    "score": 2,
+    "reason": "僅為券商賣超列表提及緯創"
+  },
+  "tag:google.com,2013:googlealerts/feed:11835247903353244533": {
+    "score": 3,
+    "reason": "討論緯創Q4營收獲利與估值影響"
+  },
+  "tag:google.com,2013:googlealerts/feed:1006544153522313650": {
+    "score": 3,
+    "reason": "提及緯創為AI伺服器潛力股"
+  },
+  "tag:google.com,2013:googlealerts/feed:12175907923121008344": {
+    "score": 6,
+    "reason": "工商時報報導，提及智慧醫療布局"
+  },
+  "tag:google.com,2013:googlealerts/feed:17538418929024549855": {
+    "score": 3,
+    "reason": "提及緯創獲投信買超"
+  },
+  "tag:google.com,2013:googlealerts/feed:1266031656454012942": {
+    "score": 2,
+    "reason": "與前一則新聞高度重複"
+  },
+  "tag:google.com,2013:googlealerts/feed:8009883940891841878": {
+    "score": 6,
+    "reason": "工商時報報導，提及智慧醫療布局"
+  },
+  "tag:google.com,2013:googlealerts/feed:10809369738929977040": {
+    "score": 1,
+    "reason": "討論高息，摘要提及過期「即時新聞」"
+  },
+  "tag:google.com,2013:googlealerts/feed:2685035524772269991": {
+    "score": 1,
+    "reason": "文章主體無關，摘要提及舊聞"
+  },
+  "tag:google.com,2013:googlealerts/feed:7259365424734081770": {
+    "score": 3,
+    "reason": "討論AI供應鏈估值重塑"
+  },
+  "tag:google.com,2013:googlealerts/feed:17247049478954297467": {
+    "score": 4,
+    "reason": "ETF加碼緯創，顯示法人動向"
+  },
+  "tag:google.com,2013:googlealerts/feed:14186465051613544355": {
+    "score": 4,
+    "reason": "分析緯創新增AI伺服器客戶"
+  },
+  "tag:google.com,2013:googlealerts/feed:6703435854358858983": {
+    "score": 2,
+    "reason": "僅文章末尾提及緯創"
+  },
+  "tag:google.com,2013:googlealerts/feed:9130805658803180449": {
+    "score": 2,
+    "reason": "僅列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:354843118009669360": {
+    "score": 2,
+    "reason": "僅列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:2071089672326587911": {
+    "score": 3,
+    "reason": "探討集團對子公司影響具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:12458515541819186190": {
+    "score": 4,
+    "reason": "分析AI伺服器成本風險具實質消息"
+  },
+  "tag:google.com,2013:googlealerts/feed:7589880631309318385": {
+    "score": 2,
+    "reason": "僅列名單，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:737700914299080494": {
+    "score": 6,
+    "reason": "工商時報報導，具長期參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:16603763912562956458": {
+    "score": 3,
+    "reason": "產業趨勢報導，精誠被提及為相關廠商"
+  },
+  "tag:google.com,2013:googlealerts/feed:11152065578942949032": {
+    "score": 6,
+    "reason": "工商時報報導，具長期參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:9306860420678601358": {
+    "score": 3,
+    "reason": "產業趨勢報導，精誠被提及為相關廠商"
+  },
+  "tag:google.com,2013:googlealerts/feed:9924846396057090026": {
+    "score": 3,
+    "reason": "產業趨勢報導，精誠被提及為相關廠商"
+  },
+  "tag:google.com,2013:googlealerts/feed:4999503992563819766": {
+    "score": 3,
+    "reason": "市場籌碼與題材分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:5997074098204013758": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:4063987753716108376": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11499381487446631533": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:7287620465772918922": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:6030589774697832876": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:3143705255356331124": {
+    "score": 2,
+    "reason": "僅列表提及，無分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:12207467728054751738": {
+    "score": 3,
+    "reason": "個股業務與產業鏈分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:15484005684334260151": {
+    "score": 4,
+    "reason": "重大政策對業務影響"
+  },
+  "tag:google.com,2013:googlealerts/feed:10697293389224332775": {
+    "score": 3,
+    "reason": "市場分析提及個股表現與族群展望"
+  },
+  "tag:google.com,2013:googlealerts/feed:9292804014242140924": {
+    "score": 2,
+    "reason": "盤前摘要列表式提及個股資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:14002498531692248251": {
+    "score": 3,
+    "reason": "財經新聞提及公司與產業趨勢"
+  },
+  "tag:google.com,2013:googlealerts/feed:8822826868720037453": {
+    "score": 2,
+    "reason": "文章列舉多檔個股，緯穎為其中之一"
+  },
+  "tag:google.com,2013:googlealerts/feed:80750657895780135": {
+    "score": 6,
+    "reason": "經濟日報報導，提及公司與大客戶動向"
+  },
+  "tag:google.com,2013:googlealerts/feed:14506720664034684768": {
+    "score": 3,
+    "reason": "聯合新聞網報導，提及產業趨勢與公司"
+  },
+  "tag:google.com,2013:googlealerts/feed:17626623506643073083": {
+    "score": 1,
+    "reason": "主體為鴻海，緯穎為次要連結式提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:14137765594076039410": {
+    "score": 6,
+    "reason": "經濟日報報導，提及產業趨勢與公司"
+  },
+  "tag:google.com,2013:googlealerts/feed:934144623280997562": {
+    "score": 1,
+    "reason": "標題偏離，緯穎為次要連結式提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:15171712136589167313": {
+    "score": 4,
+    "reason": "報導具體財務數據與新廠投資計畫"
+  },
+  "tag:google.com,2013:googlealerts/feed:11457522426714203587": {
+    "score": 4,
+    "reason": "證券公司提及後市看好"
+  },
+  "tag:google.com,2013:googlealerts/feed:8474279147240420190": {
+    "score": 3,
+    "reason": "即時新聞提及近期漲停"
+  },
+  "tag:google.com,2013:googlealerts/feed:3610122334057570776": {
+    "score": 2,
+    "reason": "僅於產業趨勢中一般提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:13982145735407525979": {
+    "score": 2,
+    "reason": "僅在賣超列表中提及，無實質分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:6058006932377630664": {
+    "score": 2,
+    "reason": "僅條列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:4535730812860337738": {
+    "score": 2,
+    "reason": "僅條列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:3996316381784103370": {
+    "score": 2,
+    "reason": "僅條列股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:8173889974669036488": {
+    "score": 3,
+    "reason": "籌碼面分析報導，具參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:1712515131374216072": {
+    "score": 2,
+    "reason": "僅列表提及，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:12465066868001417055": {
+    "score": 2,
+    "reason": "僅列表提及，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:13863097962385913370": {
+    "score": 1,
+    "reason": "提及力積電為舊聞 (10個月前收購)。"
+  },
+  "tag:google.com,2013:googlealerts/feed:10956939249281544340": {
+    "score": 2,
+    "reason": "僅列表提及，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:6270450109587547714": {
+    "score": 2,
+    "reason": "僅列表提及，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:8835799107016465009": {
+    "score": 2,
+    "reason": "僅列表提及，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:10031549496171603712": {
+    "score": 1,
+    "reason": "股市討論區貼文，無實質新聞。"
+  },
+  "tag:google.com,2013:googlealerts/feed:14461220940527257045": {
+    "score": 1,
+    "reason": "股市討論區貼文，無實質新聞。"
   }
 }
