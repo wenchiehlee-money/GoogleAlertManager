@@ -451320,5 +451320,225 @@
   "tag:google.com,2013:googlealerts/feed:17832121611316903130": {
     "score": 1,
     "reason": "社群討論貼文，缺乏實質財務與營運分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:6233115860937925248": {
+    "score": 2,
+    "reason": "僅文章列表中提及股票代號，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:7173615663659934381": {
+    "score": 3,
+    "reason": "討論本益比與EPS軌跡之投資網誌"
+  },
+  "tag:google.com,2013:googlealerts/feed:12970769555241914265": {
+    "score": 4,
+    "reason": "提及主動型ETF成分股調整異動刪除"
+  },
+  "tag:google.com,2013:googlealerts/feed:16457696177978649595": {
+    "score": 3,
+    "reason": "主動型基金調整持股與個股籌碼分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:10658504679293753637": {
+    "score": 3,
+    "reason": "主動型ETF成分股調整及配置思路探討"
+  },
+  "tag:google.com,2013:googlealerts/feed:7238532459000286432": {
+    "score": 6,
+    "reason": "工商時報權威報導，11月營收創高"
+  },
+  "tag:google.com,2013:googlealerts/feed:2502720780280842015": {
+    "score": 3,
+    "reason": "法人買超與11月營收表現之即時行情"
+  },
+  "tag:google.com,2013:googlealerts/feed:16678179995064486119": {
+    "score": 2,
+    "reason": "晨間盤勢解析提及個股，無深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:11353133538538872940": {
+    "score": 3,
+    "reason": "探討邊緣伺服器ASIC成長空間與布局"
+  },
+  "tag:google.com,2013:googlealerts/feed:2136768485118159559": {
+    "score": 6,
+    "reason": "經濟日報/Yahoo轉載醫療AI平台發表"
+  },
+  "tag:google.com,2013:googlealerts/feed:7833233632088216916": {
+    "score": 5,
+    "reason": "推出Healthcare AI Agent關鍵產品"
+  },
+  "tag:google.com,2013:googlealerts/feed:17607005343809318862": {
+    "score": 5,
+    "reason": "華碩推代理式AI醫療平台拓展商機"
+  },
+  "tag:google.com,2013:googlealerts/feed:12988492837297688807": {
+    "score": 2,
+    "reason": "股市爆料同學會轉貼醫療AI新聞"
+  },
+  "tag:google.com,2013:googlealerts/feed:14116851264583024373": {
+    "score": 1,
+    "reason": "散戶討論區情緒貼文"
+  },
+  "tag:google.com,2013:googlealerts/feed:11193828449182936078": {
+    "score": 4,
+    "reason": "美國晶片走私調查與伺服器出貨澄清"
+  },
+  "tag:google.com,2013:googlealerts/feed:16717815026633166882": {
+    "score": 6,
+    "reason": "經濟日報獨家/重點報導智慧醫療AI突破"
+  },
+  "tag:google.com,2013:googlealerts/feed:7412596464172189787": {
+    "score": 1,
+    "reason": "散戶討論區口號式貼文"
+  },
+  "tag:google.com,2013:googlealerts/feed:7185708224775142770": {
+    "score": 1,
+    "reason": "散戶討論區短文"
+  },
+  "tag:google.com,2013:googlealerts/feed:12728276241100323435": {
+    "score": 3,
+    "reason": "台股ETF持股配置提及華碩"
+  },
+  "tag:google.com,2013:googlealerts/feed:13234476271459545315": {
+    "score": 3,
+    "reason": "ETtoday報導ETF人氣與持股結構"
+  },
+  "tag:google.com,2013:googlealerts/feed:5047472507584936793": {
+    "score": 2,
+    "reason": "盤勢分析提及華碩與仁寶"
+  },
+  "tag:google.com,2013:googlealerts/feed:17045621631206276651": {
+    "score": 4,
+    "reason": "華碩針對AI伺服器暫停出貨傳聞發布重訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:16400143553218766661": {
+    "score": 3,
+    "reason": "分析輝達出口審查對供應鏈影響"
+  },
+  "tag:google.com,2013:googlealerts/feed:512955263200034879": {
+    "score": 1,
+    "reason": "股市爆料同學會情緒貼文"
+  },
+  "tag:google.com,2013:googlealerts/feed:10063405034226391339": {
+    "score": 3,
+    "reason": "分析輝達出貨疑慮與台廠澄清"
+  },
+  "tag:google.com,2013:googlealerts/feed:5439587691800761729": {
+    "score": 4,
+    "reason": "經長證實出貨延遲與華碩重訊澄清"
+  },
+  "tag:google.com,2013:googlealerts/feed:8655160916083027679": {
+    "score": 3,
+    "reason": "壹蘋新聞網報導台股ETF持股重點"
+  },
+  "tag:google.com,2013:googlealerts/feed:10699202616075853233": {
+    "score": 3,
+    "reason": "解析伺服器出貨耳語與實質影響"
+  },
+  "tag:google.com,2013:googlealerts/feed:12317147337599992029": {
+    "score": 2,
+    "reason": "股票抽籤與華碩旗下華芸科技提及"
+  },
+  "tag:google.com,2013:googlealerts/feed:3882528534574323451": {
+    "score": 1,
+    "reason": "僅為投信買賣超數據列表，無實質分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:17811051255231363046": {
+    "score": 3,
+    "reason": "提及PQC安全晶片概念與個股"
+  },
+  "tag:google.com,2013:googlealerts/feed:13025673331374903659": {
+    "score": 5,
+    "reason": "官方公布11月營收及前11月累計營收"
+  },
+  "tag:google.com,2013:googlealerts/feed:9781773395161474225": {
+    "score": 1,
+    "reason": "股市爆料同學會短文，無實質分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:335247394224377811": {
+    "score": 3,
+    "reason": "提及11月營收與股價漲停"
+  },
+  "tag:google.com,2013:googlealerts/feed:2344922774231525153": {
+    "score": 3,
+    "reason": "分析三大引擎轉型與動能"
+  },
+  "tag:google.com,2013:googlealerts/feed:10819659948121501977": {
+    "score": 3,
+    "reason": "報導營收點火與族群表現"
+  },
+  "tag:google.com,2013:googlealerts/feed:4600529920685991306": {
+    "score": 3,
+    "reason": "盤勢掃描提及觸及漲停"
+  },
+  "tag:google.com,2013:googlealerts/feed:4010806241436882221": {
+    "score": 5,
+    "reason": "官方營收公告與飆漲突破年線"
+  },
+  "tag:google.com,2013:googlealerts/feed:2522328591091926622": {
+    "score": 1,
+    "reason": "純行情數據列表無深入分析"
+  },
+  "tag:google.com,2013:googlealerts/feed:4964646115474313503": {
+    "score": 3,
+    "reason": "工業電腦族群聯袂漲停報導"
+  },
+  "tag:google.com,2013:googlealerts/feed:121595328075176721": {
+    "score": 2,
+    "reason": "盤面簡短提及個股漲跌幅"
+  },
+  "tag:google.com,2013:googlealerts/feed:8570344832071512109": {
+    "score": 3,
+    "reason": "盤勢分析提及強勢亮燈"
+  },
+  "tag:google.com,2013:googlealerts/feed:7519828251027014303": {
+    "score": 6,
+    "reason": "經濟日報精選今日最夯股報導"
+  },
+  "tag:google.com,2013:googlealerts/feed:14717934969063367544": {
+    "score": 4,
+    "reason": "詳細報導11月營收與展望"
+  },
+  "tag:google.com,2013:googlealerts/feed:13171278675544197628": {
+    "score": 3,
+    "reason": "探討轉型網通與邊緣AI布局"
+  },
+  "tag:google.com,2013:googlealerts/feed:12872545220393929879": {
+    "score": 2,
+    "reason": "股市爆料同學會短評與討論"
+  },
+  "tag:google.com,2013:googlealerts/feed:7106240806282550701": {
+    "score": 4,
+    "reason": "東森財經報導營收與累計業績"
+  },
+  "tag:google.com,2013:googlealerts/feed:6114043172216378873": {
+    "score": 3,
+    "reason": "分析量增反彈與基本面支撐"
+  },
+  "tag:google.com,2013:googlealerts/feed:1168472193733490754": {
+    "score": 3,
+    "reason": "探討漲停後之追高風險與評價"
+  },
+  "tag:google.com,2013:googlealerts/feed:16416402459399268586": {
+    "score": 3,
+    "reason": "除權息與現增時程等基本資訊"
+  },
+  "tag:google.com,2013:googlealerts/feed:1647057673903764223": {
+    "score": 3,
+    "reason": "技術面分析報導，具短線參考價值"
+  },
+  "tag:google.com,2013:googlealerts/feed:2406975463842083165": {
+    "score": 1,
+    "reason": "僅為自動產生的法人買賣超排行列表，無深入分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:7182133636114471731": {
+    "score": 1,
+    "reason": "僅為外資買超排行列表數據，無實質營運分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:1973455498942514328": {
+    "score": 1,
+    "reason": "僅條列外資買超個股名稱，無實質財務與業務分析。"
+  },
+  "tag:google.com,2013:googlealerts/feed:16143669071560409914": {
+    "score": 1,
+    "reason": "僅為投信賣超排行行情列表，無實質深入內容。"
   }
 }
