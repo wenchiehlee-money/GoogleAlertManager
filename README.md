@@ -1,4 +1,10 @@
 # GoogleAlertManager
+
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [操作介面](cli.py) · [欄位定義](raw_column_definition_GAM.md)
+
+## 專案說明
 Working space for GoogleAlertManager
 
 <!-- REPORT_TABLE_START -->
