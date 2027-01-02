@@ -31,10 +31,15 @@ from src.companies.watchlist import load_companies
 
 def to_raw_url(github_url: str) -> str:
     """將 GitHub 網頁 URL 轉換為原始 (raw) 內容 URL。"""
-    if "github.com" in github_url and "/blob/" in github_url:
-        raw_url = github_url.replace("github.com", "raw.githubusercontent.com")
-        raw_url = raw_url.replace("/blob/", "/")
-        return raw_url
+    from urllib.parse import urlparse, urlunparse
+    parsed = urlparse(github_url)
+    if (
+        parsed.scheme in ("http", "https")
+        and (parsed.hostname or "").lower() == "github.com"
+        and "/blob/" in parsed.path
+    ):
+        raw_path = parsed.path.replace("/blob/", "/", 1)
+        return urlunparse(parsed._replace(netloc="raw.githubusercontent.com", path=raw_path))
     return github_url
 
 
